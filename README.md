@@ -339,5 +339,4 @@ Projet académique - Examen Blanc SDIA
 ---
 
 **Date**: Novembre 2026  
-**Version**: 1.0.0  
-**Auteur**: Équipe de développement
+ **Auteur**: AIT EL MAHJOUB ABDESSAMAD
